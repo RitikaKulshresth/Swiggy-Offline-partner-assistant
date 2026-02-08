@@ -1,0 +1,10 @@
+{
+  "call_customer": 0,
+  "customer_unavailable": 1,
+  "get_address": 2,
+  "mark_delivered": 3,
+  "mark_picked_up": 4,
+  "navigation_help": 5,
+  "order_issue": 6,
+  "report_delay": 7
+}

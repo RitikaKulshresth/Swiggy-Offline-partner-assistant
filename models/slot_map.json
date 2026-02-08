@@ -1,0 +1,12 @@
+{
+  "<PAD>": 0,
+  "O": 1,
+  "B-location": 2,
+  "I-location": 3,
+  "B-name": 4,
+  "I-name": 5,
+  "B-reason": 6,
+  "I-reason": 7,
+  "B-time": 8,
+  "I-time": 9
+}

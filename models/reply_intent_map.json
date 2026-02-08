@@ -1,0 +1,7 @@
+{
+  "call_request": 0,
+  "eta_inquiry": 1,
+  "instruction": 2,
+  "location_inquiry": 3,
+  "other": 4
+}
